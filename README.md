@@ -2,10 +2,6 @@
 A Python-based lead generation and qualification project that collects real estate business data in Pune, cleans and validates the dataset, audits website SEO using Google Lighthouse, and categorizes potential business leads.
 # Pune Real Estate Lead Generation & Qualification
 
-## Project Overview
-This project focuses on collecting, cleaning, analyzing, and qualifying real estate business leads in Pune, Maharashtra.
-
-The objective is to identify potential businesses that may benefit from SEO optimization, website development, and digital marketing services.
 
 ## Project Objectives
 - Collect real estate business data from Google Maps.
