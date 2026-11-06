@@ -40,5 +40,4 @@ A Python-based lead generation and qualification project that collects real esta
 ## Project Outcome
 The project generates a structured dataset of real estate businesses with website details, SEO scores, and SEO categories to support lead qualification and business opportunity identification.
 
-## Disclaimer
-This project is intended for research and business analysis purposes. Data collection and usage should comply with applicable privacy policies, website terms, and regulations.
+
