@@ -26,7 +26,7 @@ A Python-based lead generation and qualification project that collects real esta
 4. SEO Auditing
 5. SEO Score Categorization
 6. Lead Qualification
-7. CSV Report Generation
+
 
 ## SEO Categorization
 
