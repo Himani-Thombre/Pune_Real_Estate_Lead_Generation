@@ -40,4 +40,15 @@ A Python-based lead generation and qualification project that collects real esta
 ## Project Outcome
 The project generates a structured dataset of real estate businesses with website details, SEO scores, and SEO categories to support lead qualification and business opportunity identification.
 
+## 📅 Project Progress – 10 November 2026
+
+### Contact Number Validation
+
+- Implemented phone number validation using Python's `phonenumbers` library.
+- Added validation checks for Indian phone numbers.
+- Classified contact numbers into Valid Format, Invalid, and Missing.
+- Integrated phone validation into the lead generation dataset.
+- Focused on improving the quality and reliability of collected leads.
+
+**Tools Used:** Python, Pandas, Phonenumbers, Jupyter Notebook
 
